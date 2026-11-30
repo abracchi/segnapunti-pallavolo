@@ -2,7 +2,7 @@
 
 // Incrementare la versione quando cambiano i file distribuiti.
 const CACHE_PREFIX = `volley-offline:${self.registration.scope}:`;
-const CACHE_NAME = `${CACHE_PREFIX}v2`;
+const CACHE_NAME = `${CACHE_PREFIX}v3`;
 const ASSETS = [
   './index.html', './offline.js', './manifest.webmanifest',
   './volleyball-180.png', './volleyball-192.png', './volleyball-512.png'

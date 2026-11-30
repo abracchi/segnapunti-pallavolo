@@ -2,10 +2,10 @@
 
 // Incrementare la versione quando cambiano i file distribuiti.
 const CACHE_PREFIX = `volley-offline:${self.registration.scope}:`;
-const CACHE_NAME = `${CACHE_PREFIX}v1`;
+const CACHE_NAME = `${CACHE_PREFIX}v2`;
 const ASSETS = [
   './index.html', './offline.js', './manifest.webmanifest',
-  './icon-180.png', './icon-192.png', './icon-512.png'
+  './volleyball-180.png', './volleyball-192.png', './volleyball-512.png'
 ].map(path => new URL(path, self.registration.scope).href);
 const HOME = ASSETS[0];
 
